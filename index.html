@@ -1,0 +1,533 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="utf-8"/>
+    <meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+    <title>AXIS EVS - Seu Corpo em Equilíbrio</title>
+    <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+    <link href="https://fonts.googleapis.com" rel="preconnect"/>
+    <link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700&amp;family=Playfair+Display:ital,wght@0,400..900;1,400..900&amp;display=swap" rel="stylesheet"/>
+    <script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "outline": "#7a7582",
+                        "on-background": "#1d1b20",
+                        "surface-tint": "#6750a4",
+                        "background": "#fdf7ff",
+                        "primary": "#064e3b", // Forest Green
+                        "primary-light": "#0b765a",
+                        "primary-dark": "#033226",
+                        "surface": "#fdf7ff",
+                        "surface-container-high": "#ece6ee",
+                        "on-surface": "#1d1b20",
+                        "on-surface-variant": "#494551",
+                        "surface-container-lowest": "#ffffff"
+                    },
+                    borderRadius: {
+                        "DEFAULT": "0.75rem",
+                        "lg": "1rem",
+                        "xl": "1.5rem",
+                        "2xl": "2rem",
+                        "full": "9999px"
+                    },
+                    spacing: {
+                        "md": "24px",
+                        "lg": "48px",
+                        "xl": "80px",
+                        "sm": "12px",
+                        "container-max": "1280px",
+                        "gutter": "24px",
+                        "base": "8px",
+                        "xs": "4px"
+                    },
+                    fontFamily: {
+                        sans: ["Outfit", "Inter", "sans-serif"],
+                        display: ["Playfair Display", "serif"]
+                    }
+                }
+            }
+        }
+    </script>
+    <style>
+        html { scroll-behavior: smooth; }
+        .organic-shadow { box-shadow: 0 20px 40px -15px rgba(6, 78, 59, 0.08); }
+        .ambient-glow { box-shadow: 0 0 80px 20px rgba(6, 78, 59, 0.04); }
+        .glass-card { background: rgba(255, 255, 255, 0.85); backdrop-filter: blur(16px); -webkit-backdrop-filter: blur(16px); }
+        .gradient-bg { background: linear-gradient(135deg, #fdf7ff 0%, #f4fbf7 100%); }
+    </style>
+  <script type="module" crossorigin src="./assets/vitrine-CvqtZ6tb.js"></script>
+</head>
+<body class="bg-surface text-on-surface font-sans min-h-screen flex flex-col antialiased">
+    <!-- Navbar Header -->
+    <header class="bg-white/80 backdrop-blur-md text-primary docked full-width top-0 sticky shadow-sm z-50 border-b border-emerald-500/5">
+        <div class="max-w-container-max mx-auto px-4 md:px-8 flex justify-between items-center h-20">
+            <div class="flex justify-start">
+                <a class="font-display text-primary tracking-tight font-bold flex items-center gap-3" href="index.html">
+                    <div class="h-16 w-16 rounded-full border border-emerald-500/10 flex items-center justify-center overflow-hidden bg-white shrink-0">
+                        <img src="./assets/logo-nGs2Iwky.png" class="h-full w-full object-contain scale-[1.65]" alt="AXIS EVS Logo" />
+                    </div>
+                    <span class="text-xl md:text-2xl font-bold font-display whitespace-nowrap">AXIS EVS</span>
+                </a>
+            </div>
+            <div class="flex items-center gap-2 md:gap-4">
+                <a class="text-xs md:text-sm font-semibold px-3.5 py-2 rounded-full border border-[#064e3b]/10 text-on-surface-variant hover:text-primary hover:bg-[#064e3b]/5 transition-all whitespace-nowrap" href="cardapio.html">Cardápio</a>
+                <a class="text-xs md:text-sm font-semibold px-3.5 py-2 rounded-full border border-[#064e3b]/10 text-on-surface-variant hover:text-primary hover:bg-[#064e3b]/5 transition-all whitespace-nowrap" href="programas.html">Programas</a>
+                <a class="hidden md:inline-flex justify-center items-center px-5 py-2.5 bg-primary text-white rounded-full font-semibold text-sm hover:bg-primary-light transition-all shadow-md shadow-primary/10" href="https://wa.me/5512997314577" target="_blank">Contato</a>
+            </div>
+        </div>
+    </header>
+
+    <main class="flex-grow">
+        <!-- Seção 1: Dobra Inicial (Hero Section) -->
+        <section class="pt-16 pb-20 relative overflow-hidden gradient-bg" id="hero-section">
+            <div class="absolute top-0 right-0 w-[800px] h-[800px] bg-emerald-100/40 rounded-full blur-[120px] -z-10 translate-x-1/3 -translate-y-1/4"></div>
+            <div class="absolute bottom-0 left-0 w-[600px] h-[600px] bg-emerald-50/30 rounded-full blur-[100px] -z-10 -translate-x-1/3 translate-y-1/4"></div>
+            
+            <div class="max-w-container-max mx-auto px-gutter grid grid-cols-1 md:grid-cols-12 gap-gutter items-center min-h-[550px]">
+                <!-- Text Container -->
+                <div id="hero-text-container" class="md:col-span-6 space-y-md z-10 transition-all duration-500">
+                    <span class="inline-block px-3 py-1 bg-emerald-500/10 text-primary rounded-full font-bold text-xs uppercase tracking-widest">Nutrição &amp; Estilo de Vida</span>
+                    <h1 id="hero-title" class="font-display text-primary font-extrabold text-4xl md:text-5xl lg:text-6xl leading-[1.1]">
+                        Seu Corpo em Equilíbrio, Sua Rotina com Mais Energia e Vitalidade!
+                    </h1>
+                    <p id="hero-desc" class="font-normal text-base md:text-lg text-on-surface-variant leading-relaxed max-w-xl">
+                        Descubra como a nutrição de alta qualidade aliada a um acompanhamento diário e personalizado pode transformar a sua disposição, o seu corpo e o seu bem-estar — sem dietas restritivas e sem complicações.
+                    </p>
+                </div>
+                <!-- Image Container -->
+                <div id="hero-image-container" class="md:col-span-6 relative z-10 mt-10 md:mt-0 transition-all duration-500 flex justify-center">
+                    <div class="relative w-full max-w-[480px] aspect-[4/5] rounded-[2.5rem] rounded-bl-none overflow-hidden organic-shadow border-4 border-white">
+                        <img id="hero-img" class="w-full h-full object-cover" src="./assets/running-BkuqgGfG.jpg" alt="Active running lifestyle"/>
+                    </div>
+                    <!-- Floating decorative card -->
+                    <div id="hero-floating-card" class="absolute bottom-10 left-0 lg:-left-6 glass-card p-4 rounded-xl border border-white/40 shadow-xl shadow-emerald-950/5 hidden sm:block animate-bounce" style="animation-duration: 4s;">
+                        <div class="flex items-center gap-3">
+                            <div class="w-10 h-10 rounded-full bg-emerald-500/10 flex items-center justify-center text-primary">
+                                <span class="material-symbols-outlined font-bold">spa</span>
+                            </div>
+                            <div>
+                                <p class="text-xs text-on-surface-variant font-medium">Ingredientes</p>
+                                <p class="text-sm font-bold text-primary">100% Nutritivos</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Seção 2: Quem Somos e Nosso Objetivo -->
+        <section id="about-section" class="py-24 bg-white border-y border-emerald-500/5">
+            <div class="max-w-container-max mx-auto px-gutter">
+                <div class="grid grid-cols-1 md:grid-cols-12 gap-12 md:gap-gutter items-center">
+                    <!-- Image Block -->
+                    <div id="about-image-container" class="order-2 md:order-1 md:col-span-5 md:col-start-1 relative aspect-square md:aspect-[4/5] rounded-[2.5rem] rounded-tr-none overflow-hidden border-4 border-[#fdf7ff] shadow-xl shadow-emerald-950/5 transition-all duration-500">
+                        <img id="about-image-img" class="w-full h-full object-cover hover:scale-105 transition-all duration-700" src="./assets/purpose-B-JEDJcK.jpg" alt="Science of nutrition"/>
+                    </div>
+                    <!-- Text Block -->
+                    <div id="about-text-container" class="order-1 md:order-2 md:col-span-6 md:col-start-7 space-y-6 transition-all duration-500">
+                        <span class="inline-block px-3 py-1 bg-emerald-500/10 text-primary rounded-full font-bold text-xs uppercase tracking-widest">Nosso Propósito</span>
+                        <h2 class="font-display text-primary font-bold text-3xl md:text-4xl leading-tight">
+                            Muito Mais que Nutrição: Um Estilo de Vida Ativo e Saudável
+                        </h2>
+                        <div id="about-text" class="space-y-4 text-on-surface-variant text-base md:text-lg leading-relaxed">
+                            <p>
+                                A nossa empresa nasceu com um propósito muito claro: facilitar a sua jornada em direção a uma vida extraordinária. Sabemos que, no ritmo acelerado do dia a dia, cuidar da alimentação e manter bons hábitos pode parecer um grande desafio. É por isso que criamos um espaço integrado de bem-estar onde você encontra acolhimento, nutrição prática de alta qualidade e o suporte humano necessário para alcançar as suas metas de saúde.
+                            </p>
+                            <p>
+                                O nosso grande objetivo é provar que comer de forma equilibrada e nutritiva não precisa ser sem graça e nem sinônimo de sacrifício. Aqui, nós ajudamos você a redefinir a sua relação com a comida, fornecendo opções que nutrem o seu corpo de verdade, aceleram o seu metabolismo e dão o combustível exato que a sua rotina exige.
+                            </p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Seção 3: Qualidade e Diferenciais dos Nossos Produtos -->
+        <section class="py-24 bg-[#fcf8ff]" id="differentials-section">
+            <div class="max-w-container-max mx-auto px-gutter">
+                <div class="text-center space-y-4 max-w-2xl mx-auto mb-16">
+                    <span class="inline-block px-3 py-1 bg-emerald-500/10 text-primary rounded-full font-bold text-xs uppercase tracking-widest">Qualidade Premium</span>
+                    <h2 class="font-display text-primary font-bold text-3xl md:text-4xl">Nutrição Inteligente e Sabor Irresistível em Cada Opção</h2>
+                    <p class="text-on-surface-variant text-base">Descubra os diferenciais que tornam as preparações do nosso espaço únicas e cientificamente balanceadas para o seu organismo.</p>
+                </div>
+                
+                <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+                    <!-- Card 1 -->
+                    <div class="bg-white p-8 rounded-2xl border border-emerald-500/5 shadow-md shadow-emerald-950/2 hover:-translate-y-1.5 transition-all duration-300 group">
+                        <div class="w-12 h-12 rounded-xl bg-emerald-50 flex items-center justify-center text-primary mb-6 group-hover:bg-primary group-hover:text-white transition-all">
+                            <span class="material-symbols-outlined font-bold">nutrition</span>
+                        </div>
+                        <h3 class="text-xl font-bold text-primary mb-3">Alta Densidade Nutricional</h3>
+                        <p class="text-on-surface-variant text-sm leading-relaxed">
+                            Todas as nossas preparações e programas são elaborados com matérias-primas de alta digestibilidade e excelente absorção, oferecendo um blend perfeito de vitamins e minerais antioxidantes para blindar o seu sistema imunológico.
+                        </p>
+                    </div>
+
+                    <!-- Card 2 -->
+                    <div class="bg-white p-8 rounded-2xl border border-emerald-500/5 shadow-md shadow-emerald-950/2 hover:-translate-y-1.5 transition-all duration-300 group">
+                        <div class="w-12 h-12 rounded-xl bg-emerald-50 flex items-center justify-center text-primary mb-6 group-hover:bg-primary group-hover:text-white transition-all">
+                            <span class="material-symbols-outlined font-bold">fitness_center</span>
+                        </div>
+                        <h3 class="text-xl font-bold text-primary mb-3">Aporte Superior de Proteínas</h3>
+                        <p class="text-on-surface-variant text-sm leading-relaxed">
+                            Foco no suporte à massa muscular, na preservação dos tecidos e na saciedade prolongada, utilizando fontes proteicas nobres e de alto valor biológico.
+                        </p>
+                    </div>
+
+                    <!-- Card 3 -->
+                    <div class="bg-white p-8 rounded-2xl border border-emerald-500/5 shadow-md shadow-emerald-950/2 hover:-translate-y-1.5 transition-all duration-300 group">
+                        <div class="w-12 h-12 rounded-xl bg-emerald-50 flex items-center justify-center text-primary mb-6 group-hover:bg-primary group-hover:text-white transition-all">
+                            <span class="material-symbols-outlined font-bold">grain</span>
+                        </div>
+                        <h3 class="text-xl font-bold text-primary mb-3">Fibras Inteligentes</h3>
+                        <p class="text-on-surface-variant text-sm leading-relaxed">
+                            Nossas opções são ricas em fibras solúveis que auxiliam no bom funcionamento do sistema digestivo e estabilizam os níveis de açúcar no sangue, ajudando a controlar os picos de fome ao longo do dia.
+                        </p>
+                    </div>
+
+                    <!-- Card 4 -->
+                    <div class="bg-white p-8 rounded-2xl border border-emerald-500/5 shadow-md shadow-emerald-950/2 hover:-translate-y-1.5 transition-all duration-300 group md:col-span-1 lg:col-span-1 lg:col-start-1">
+                        <div class="w-12 h-12 rounded-xl bg-emerald-50 flex items-center justify-center text-primary mb-6 group-hover:bg-primary group-hover:text-white transition-all">
+                            <span class="material-symbols-outlined font-bold">speed</span>
+                        </div>
+                        <h3 class="text-xl font-bold text-primary mb-3">Calorias Rigidamente Controladas</h3>
+                        <p class="text-on-surface-variant text-sm leading-relaxed">
+                            Soluções de baixo valor calórico que facilitam o gerenciamento de peso de forma saudável, garantindo que você se sinta leve, nutrido e saciado.
+                        </p>
+                    </div>
+
+                    <!-- Card 5 -->
+                    <div class="bg-white p-8 rounded-2xl border border-emerald-500/5 shadow-md shadow-emerald-950/2 hover:-translate-y-1.5 transition-all duration-300 group md:col-span-2 lg:col-span-2">
+                        <div class="w-12 h-12 rounded-xl bg-emerald-50 flex items-center justify-center text-primary mb-6 group-hover:bg-primary group-hover:text-white transition-all">
+                            <span class="material-symbols-outlined font-bold">cookie</span>
+                        </div>
+                        <h3 class="text-xl font-bold text-primary mb-3">Conceito Gourmet Saudável</h3>
+                        <p class="text-on-surface-variant text-sm leading-relaxed">
+                            Criamos receitas fit exclusivas — de Shakes super cremosos a waffles e muffins — para que você possa desfrutar de sabores deliciosos e doces sem culpa e sem açúcar refinado.
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Seção 4: O Método do Acompanhamento Personalizado -->
+        <section class="py-24 bg-white" id="method-section">
+            <div class="max-w-container-max mx-auto px-gutter">
+                <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 items-start">
+                    <!-- Left: Header and Intro -->
+                    <div class="lg:col-span-5 space-y-6 lg:sticky lg:top-28">
+                        <span class="inline-block px-3 py-1 bg-emerald-500/10 text-primary rounded-full font-bold text-xs uppercase tracking-widest">Sucesso Garantido</span>
+                        <h2 class="font-display text-primary font-bold text-3xl md:text-4xl leading-tight">
+                            O Acompanhamento Personalizado que Garante o Seu Resultado
+                        </h2>
+                        <h4 class="text-xl font-semibold text-emerald-700">Você nunca mais estará sozinho na sua jornada de bem-estar.</h4>
+                        <div class="text-on-surface-variant space-y-4 text-base leading-relaxed">
+                            <p>
+                                Muitas pessoas começam um plano de emagrecimento ou mudança de hábitos e acabam desistindo no meio do caminho. Isso acontece porque a maioria das abordagens tradicionais foca apenas em "o que comer", ignorando a rotina e os desafios reais do dia a dia.
+                            </p>
+                            <p>
+                                O nosso método de acompanhamento personalizado atua diretamente nos fatores que costumam sabotar os seus resultados:
+                            </p>
+                        </div>
+                    </div>
+                    
+                    <!-- Right: Pillars list -->
+                    <div class="lg:col-span-7 grid grid-cols-1 sm:grid-cols-2 gap-6">
+                        <!-- Pillar 1 -->
+                        <div class="bg-[#fdf7ff] p-6 rounded-2xl border border-emerald-500/5 shadow-sm space-y-3">
+                            <div class="w-10 h-10 rounded-full bg-emerald-500/10 text-primary flex items-center justify-center">
+                                <span class="material-symbols-outlined font-bold">check</span>
+                            </div>
+                            <h4 class="font-bold text-primary text-lg">Vencendo a Procrastinação</h4>
+                            <p class="text-on-surface-variant text-sm leading-relaxed">
+                                Ajudamos você a dar o primeiro passo e a se manter firme no planejamento, transformando a mudança de hábitos em um processo natural e prazeroso.
+                            </p>
+                        </div>
+
+                        <!-- Pillar 2 -->
+                        <div class="bg-[#fdf7ff] p-6 rounded-2xl border border-emerald-500/5 shadow-sm space-y-3">
+                            <div class="w-10 h-10 rounded-full bg-emerald-500/10 text-primary flex items-center justify-center">
+                                <span class="material-symbols-outlined font-bold">check</span>
+                            </div>
+                            <h4 class="font-bold text-primary text-lg">Construindo Disciplina</h4>
+                            <p class="text-on-surface-variant text-sm leading-relaxed">
+                                Através de metas possíveis e semanais, nós fortalecemos o seu compromisso com você mesmo, criando uma rotina sustentável a longo prazo.
+                            </p>
+                        </div>
+
+                        <!-- Pillar 3 -->
+                        <div class="bg-[#fdf7ff] p-6 rounded-2xl border border-emerald-500/5 shadow-sm space-y-3">
+                            <div class="w-10 h-10 rounded-full bg-emerald-500/10 text-primary flex items-center justify-center">
+                                <span class="material-symbols-outlined font-bold">check</span>
+                            </div>
+                            <h4 class="font-bold text-primary text-lg">Gestão de Tempo</h4>
+                            <p class="text-on-surface-variant text-sm leading-relaxed">
+                                Adaptamos a nutrição de alta performance à sua agenda diária, garantindo soluções rápidas para que a falta de tempo nunca mais seja uma desculpa.
+                            </p>
+                        </div>
+
+                        <!-- Pillar 4 -->
+                        <div class="bg-[#fdf7ff] p-6 rounded-2xl border border-emerald-500/5 shadow-sm space-y-3">
+                            <div class="w-10 h-10 rounded-full bg-emerald-500/10 text-primary flex items-center justify-center">
+                                <span class="material-symbols-outlined font-bold">check</span>
+                            </div>
+                            <h4 class="font-bold text-primary text-lg">Comunidade e Apoio</h4>
+                            <p class="text-on-surface-variant text-sm leading-relaxed">
+                                Você fará parte de um ambiente estimulante e acolhedor, onde celebramos juntos cada microvitória e conquista ao longo da sua jornada de transformação.
+                            </p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Seção 5: Destaques do Nosso Cardápio Saudável -->
+        <section class="py-24 bg-[#faf5fc]" id="highlights-section">
+            <div class="max-w-container-max mx-auto px-gutter">
+                <div class="text-center space-y-4 max-w-2xl mx-auto mb-16">
+                    <span class="inline-block px-3 py-1 bg-emerald-500/10 text-primary rounded-full font-bold text-xs uppercase tracking-widest">Nosso Cardápio</span>
+                    <h2 class="font-display text-primary font-bold text-3xl md:text-4xl">Descubra a Nossa Linha de Delícias Nutritivas</h2>
+                    <p class="text-on-surface-variant text-base">Uma prévia das refeições funcionais e lanches fit que estão esperando por você no nosso espaço.</p>
+                </div>
+                
+                <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6">
+                    <!-- Shake -->
+                    <div class="bg-white rounded-2xl overflow-hidden border border-emerald-500/5 shadow-sm flex flex-col group hover:-translate-y-1 transition-all duration-300">
+                        <div class="h-48 relative overflow-hidden">
+                            <img class="w-full h-full object-cover group-hover:scale-105 transition-all duration-500" src="./assets/shake-CjZhFSXB.jpg" alt="Shakes Gourmet Cremosos"/>
+                            <span class="absolute top-3 right-3 px-2.5 py-1 bg-emerald-600 text-white text-xs font-bold rounded-full">Refeição</span>
+                        </div>
+                        <div class="p-6 flex-grow flex flex-col justify-between space-y-4">
+                            <div class="space-y-2">
+                                <h3 class="font-bold text-primary text-lg">Shakes Gourmet Cremosos</h3>
+                                <p class="text-on-surface-variant text-xs leading-relaxed">
+                                    Uma refeição completa, cremosa e extremamente saborosa. Oferece o equilíbrio perfeito entre carboidratos saudáveis, proteínas de alta qualidade e fibras, com calorias controladas.
+                                </p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Waffle -->
+                    <div class="bg-white rounded-2xl overflow-hidden border border-emerald-500/5 shadow-sm flex flex-col group hover:-translate-y-1 transition-all duration-300">
+                        <div class="h-48 relative overflow-hidden">
+                            <img class="w-full h-full object-cover group-hover:scale-105 transition-all duration-500" src="./assets/waffle-CeJqpGq3.jpg" alt="Waffles Recheados Fit"/>
+                            <span class="absolute top-3 right-3 px-2.5 py-1 bg-emerald-600 text-white text-xs font-bold rounded-full">Lanche Fit</span>
+                        </div>
+                        <div class="p-6 flex-grow flex flex-col justify-between space-y-4">
+                            <div class="space-y-2">
+                                <h3 class="font-bold text-primary text-lg">Waffles Recheados Fit</h3>
+                                <p class="text-on-surface-variant text-xs leading-relaxed">
+                                    Uma opção quentinha e dourada, rica em proteínas e fibras. O lanche perfeito para quem quer mastigar algo delicioso enquanto mantém o foco na rotina saudável.
+                                </p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Muffins -->
+                    <div class="bg-white rounded-2xl overflow-hidden border border-emerald-500/5 shadow-sm flex flex-col group hover:-translate-y-1 transition-all duration-300">
+                        <div class="h-48 relative overflow-hidden">
+                            <img class="w-full h-full object-cover group-hover:scale-105 transition-all duration-500" src="https://images.unsplash.com/photo-1607958996333-41aef7caefaa?auto=format&fit=crop&q=80&w=600" alt="Muffins Proteicos"/>
+                            <span class="absolute top-3 right-3 px-2.5 py-1 bg-emerald-600 text-white text-xs font-bold rounded-full">Proteico</span>
+                        </div>
+                        <div class="p-6 flex-grow flex flex-col justify-between space-y-4">
+                            <div class="space-y-2">
+                                <h3 class="font-bold text-primary text-lg">Muffins Proteicos</h3>
+                                <p class="text-on-surface-variant text-xs leading-relaxed">
+                                    Um lanche compacto com surpreendente concentração proteica e de fibras. Desenvolvido especialmente para conferir saciedade prolongada com baixíssimas calorias.
+                                </p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Megachá -->
+                    <div class="bg-white rounded-2xl overflow-hidden border border-emerald-500/5 shadow-sm flex flex-col group hover:-translate-y-1 transition-all duration-300">
+                        <div class="h-48 relative overflow-hidden">
+                            <img class="w-full h-full object-cover group-hover:scale-105 transition-all duration-500" src="https://images.unsplash.com/photo-1576092768241-dec231879fc3?auto=format&fit=crop&q=80&w=600" alt="Megachá Funcional"/>
+                            <span class="absolute top-3 right-3 px-2.5 py-1 bg-emerald-600 text-white text-xs font-bold rounded-full">Bebida</span>
+                        </div>
+                        <div class="p-6 flex-grow flex flex-col justify-between space-y-4">
+                            <div class="space-y-2">
+                                <h3 class="font-bold text-primary text-lg">Megachá Funcional</h3>
+                                <p class="text-on-surface-variant text-xs leading-relaxed">
+                                    Uma combinação exclusiva de ervas botânicas e estimulantes naturais que elevam a disposição, otimizam o foco mental e ajudam na eliminação de retenção de líquidos.
+                                </p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="text-center mt-12">
+                    <a class="inline-flex justify-center items-center px-8 py-3.5 bg-primary text-white rounded-full font-semibold hover:bg-primary-light transition-all shadow-md shadow-primary/10" href="cardapio.html">Explorar Todo o Cardápio</a>
+                </div>
+            </div>
+        </section>
+
+        <!-- Seção 6: Depoimentos de Quem Já Transformou a Vida -->
+        <section class="py-24 bg-white" id="testimonials-section">
+            <div class="max-w-container-max mx-auto px-gutter">
+                <div class="text-center space-y-4 max-w-2xl mx-auto mb-16">
+                    <span class="inline-block px-3 py-1 bg-emerald-500/10 text-primary rounded-full font-bold text-xs uppercase tracking-widest">Transformações Reais</span>
+                    <h2 class="font-display text-primary font-bold text-3xl md:text-4xl">Depoimentos de Quem Já Transformou a Vida</h2>
+                    <p class="text-on-surface-variant text-base">Veja o feedback honesto de clientes que adotaram o nosso acompanhamento.</p>
+                </div>
+
+                <div class="grid grid-cols-1 md:grid-cols-2 gap-8 max-w-4xl mx-auto">
+                    <!-- Testimonial 1 -->
+                    <div class="bg-[#fcf8ff] p-8 rounded-2xl border border-emerald-500/5 shadow-sm flex flex-col justify-between space-y-6 relative">
+                        <span class="material-symbols-outlined text-5xl text-primary/10 absolute top-4 right-6 font-bold" style="font-variation-settings: 'FILL' 1;">format_quote</span>
+                        <p class="text-on-surface-variant text-base leading-relaxed italic z-10">
+                            "O acompanhamento personalizado mudou tudo para mim. Eu tentava começar dietas e sempre desistia por falta de tempo. Com o suporte diário e a praticidade das refeições do espaço, recuperei minha energia e perdi peso de forma natural e sem passar fome!"
+                        </p>
+                        <div class="flex items-center gap-3 border-t border-emerald-500/10 pt-4">
+                            <div class="w-10 h-10 rounded-full bg-primary flex items-center justify-center text-white font-bold text-sm">
+                                MS
+                            </div>
+                            <div>
+                                <h4 class="font-bold text-primary text-sm">Mariana S.</h4>
+                                <p class="text-xs text-on-surface-variant">Cliente Ativa</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Testimonial 2 -->
+                    <div class="bg-[#fcf8ff] p-8 rounded-2xl border border-emerald-500/5 shadow-sm flex flex-col justify-between space-y-6 relative">
+                        <span class="material-symbols-outlined text-5xl text-primary/10 absolute top-4 right-6 font-bold" style="font-variation-settings: 'FILL' 1;">format_quote</span>
+                        <p class="text-on-surface-variant text-base leading-relaxed italic z-10">
+                            "O ambiente e a comunidade do espaço são sensacionais. Cada conquista nossa é celebrada de verdade. As opções saudáveis, como os waffles e os chás funcionais, substituíram perfeitamente meus doces da tarde."
+                        </p>
+                        <div class="flex items-center gap-3 border-t border-emerald-500/10 pt-4">
+                            <div class="w-10 h-10 rounded-full bg-emerald-600 flex items-center justify-center text-white font-bold text-sm">
+                                RT
+                            </div>
+                            <div>
+                                <h4 class="font-bold text-primary text-sm">Ricardo T.</h4>
+                                <p class="text-xs text-on-surface-variant">Membro da Comunidade</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Seção 7: Localização, Contato e Horários -->
+        <section class="py-24 bg-[#faf5fc] border-t border-emerald-500/5" id="location-section">
+            <div class="max-w-container-max mx-auto px-gutter">
+                <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
+                    <!-- Left: Contact Details -->
+                    <div class="lg:col-span-5 space-y-6">
+                        <span class="inline-block px-3 py-1 bg-emerald-500/10 text-primary rounded-full font-bold text-xs uppercase tracking-widest">Atendimento Presencial</span>
+                        <h2 class="font-display text-primary font-bold text-3xl md:text-4xl">
+                            Venha Nos Visitar e Conhecer o Nosso Espaço!
+                        </h2>
+                        
+                        <div class="space-y-4">
+                            <div class="flex items-start gap-4">
+                                <div class="w-10 h-10 rounded-full bg-emerald-50 flex items-center justify-center text-primary shrink-0">
+                                    <span class="material-symbols-outlined font-bold">pin_drop</span>
+                                </div>
+                                <div>
+                                    <h4 class="font-bold text-primary">Nosso Endereço</h4>
+                                    <p class="text-on-surface-variant text-sm mt-0.5">
+                                        Axis Evs - Espaço Herbalife satélite<br/>
+                                        Av. Cassiopeia, 438 - Jardim Satélite<br/>
+                                        São José dos Campos - SP, 12230-010
+                                    </p>
+                                </div>
+                            </div>
+
+                            <div class="flex items-start gap-4">
+                                <div class="w-10 h-10 rounded-full bg-emerald-50 flex items-center justify-center text-primary shrink-0">
+                                    <span class="material-symbols-outlined font-bold">chat</span>
+                                </div>
+                                <div>
+                                    <h4 class="font-bold text-primary">Fale Conosco</h4>
+                                    <p class="text-on-surface-variant text-sm mt-0.5">
+                                        comunicar via WhatsApp ou Instagram:
+                                    </p>
+                                    <div class="flex flex-wrap gap-2 mt-3">
+                                        <a class="inline-flex justify-center items-center gap-2 px-4 py-2 bg-[#25d366] text-white rounded-full font-semibold text-xs hover:bg-[#20ba5a] transition-all shadow-sm" href="https://wa.me/5512997314577" target="_blank">
+                                            <span class="material-symbols-outlined text-sm font-bold">phone_android</span>
+                                            (12) 99731-4577
+                                        </a>
+                                        <a id="footer-instagram" class="inline-flex justify-center items-center gap-2 px-4 py-2 bg-gradient-to-r from-[#833ab4] via-[#fd1d1d] to-[#fcb045] text-white rounded-full font-semibold text-xs hover:opacity-90 transition-all shadow-sm" href="https://www.instagram.com/axis_evs?igsh=NDFnZml1Z2Exb3Z6" target="_blank">
+                                            <img src="./assets/instagram-BDk-CUrI.png" class="h-4 w-4 object-contain brightness-0 invert" alt="Instagram Logo" />
+                                            @axis_evs
+                                        </a>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Right: Schedule Table -->
+                    <div class="lg:col-span-7 bg-white p-6 md:p-8 rounded-3xl border border-emerald-500/5 shadow-xl shadow-emerald-950/2">
+                        <h3 class="font-bold text-primary text-xl mb-6 flex items-center gap-2">
+                            <span class="material-symbols-outlined font-bold text-emerald-600">schedule</span>
+                            Horários de Atendimento Presencial
+                        </h3>
+                        <div class="overflow-x-auto">
+                            <table class="w-full text-left border-collapse">
+                                <thead>
+                                    <tr class="border-b border-emerald-500/10">
+                                        <th class="pb-3 text-sm font-bold text-primary">Dia da Semana</th>
+                                        <th class="pb-3 text-sm font-bold text-primary">Horário</th>
+                                        <th class="pb-3 text-sm font-bold text-primary">O que Oferecemos</th>
+                                    </tr>
+                                </thead>
+                                <tbody class="divide-y divide-emerald-500/5">
+                                    <tr>
+                                        <td class="py-4 text-sm font-semibold text-primary">Segunda a Sexta-feira</td>
+                                        <td class="py-4 text-sm text-on-surface-variant">10h00 às 17h00</td>
+                                        <td class="py-4 text-sm text-on-surface-variant">Atendimento personalizado, almoço saudável e avaliações físicas.</td>
+                                    </tr>
+                                    <tr>
+                                        <td class="py-4 text-sm font-semibold text-primary">Sábado</td>
+                                        <td class="py-4 text-sm text-on-surface-variant">10h00 às 14h00</td>
+                                        <td class="py-4 text-sm text-on-surface-variant">Degustação de receitas gourmet e encontros da nossa comunidade.</td>
+                                    </tr>
+                                    <tr class="bg-emerald-500/5">
+                                        <td class="py-3 px-3 text-xs font-semibold text-primary rounded-l-lg" colspan="2">Serviço Especial</td>
+                                        <td class="py-3 px-3 text-xs text-on-surface-variant rounded-r-lg">Suporte rápido para planejamento semanal e retirada de kits.</td>
+                                    </tr>
+                                </tbody>
+                            </table>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Rodapé Legal e Salvaguardas (Disclaimer) -->
+        <section class="bg-white py-12 border-t border-emerald-500/5">
+            <div class="max-w-4xl mx-auto px-gutter text-center space-y-4">
+                <h4 class="text-xs uppercase tracking-wider font-bold text-primary/60">Salvaguardas e Termos de Responsabilidade</h4>
+                <div class="text-[11px] md:text-xs text-on-surface-variant/80 leading-relaxed text-justify space-y-2 max-w-3xl mx-auto">
+                    <p>
+                        <strong>Termo de conformidade ética e profissional indispensável para a seriedade do seu portal.</strong> Os resultados apresentados e as transformações corporais mencionadas refletem histórias pessoais de clientes que seguiram o programa com dedicação e disciplina. Os resultados individuais podem variar de pessoa para pessoa, considerando fatores fisiológicos individuais, taxas de metabolismo e a prática regular de atividades físicas.
+                    </p>
+                    <p>
+                        Este site tem caráter estritamente educativo e informativo, focado na promoção de hábitos saudáveis e estilo de vida ativo. Nossas soluções nutricionais e acompanhamento de bem-estar não substituem o aconselhamento, diagnóstico ou tratamento médico e de profissionais especializados de saúde.
+                    </p>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="bg-surface-container-lowest text-[#064e3b] font-body-md text-sm border-t border-emerald-500/5 py-8">
+        <div class="w-full px-lg flex flex-col md:flex-row justify-between items-center max-w-container-max mx-auto gap-lg">
+            <div class="font-display text-lg font-bold flex-shrink-0">
+                AXIS EVS
+            </div>
+            <div class="text-xs text-gray-500">
+                © 2026 Health & Wellness Ecosystem. Todos os direitos reservados.
+            </div>
+        </div>
+    </footer>
+</body>
+</html>

@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="utf-8"/>
+    <meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+    <title>AXIS EVS - Cardápio</title>
+    <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+    <link href="https://fonts.googleapis.com" rel="preconnect"/>
+    <link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500&amp;family=Playfair+Display:wght@600;700&amp;display=swap" rel="stylesheet"/>
+    <script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "outline": "#7a7582",
+                        "on-background": "#1d1b20",
+                        "surface-tint": "#6750a4",
+                        "background": "#fdf7ff",
+                        "primary": "#064e3b", // Forest Green for Client
+                        "surface": "#fdf7ff",
+                        "surface-container-high": "#ece6ee",
+                        "on-surface": "#1d1b20",
+                        "on-surface-variant": "#494551",
+                        "surface-container-lowest": "#ffffff"
+                    },
+                    "borderRadius": {
+                        "DEFAULT": "0.5rem",
+                        "lg": "0.5rem",
+                        "xl": "0.75rem",
+                        "full": "9999px"
+                    },
+                    "spacing": {
+                        "md": "24px",
+                        "lg": "48px",
+                        "xl": "80px",
+                        "sm": "12px",
+                        "container-max": "1280px",
+                        "gutter": "24px",
+                        "base": "8px",
+                        "xs": "4px"
+                    },
+                    "fontFamily": {
+                        "body-md": ["Inter"],
+                        "label-md": ["Inter"],
+                        "display-lg-mobile": ["Playfair Display"],
+                        "display-lg": ["Playfair Display"],
+                        "body-lg": ["Inter"],
+                        "headline-sm": ["Playfair Display"],
+                        "headline-md": ["Playfair Display"]
+                    }
+                }
+            }
+        }
+    </script>
+    <style>
+        html { scroll-behavior: smooth; }
+        .organic-shadow { box-shadow: 0 32px 64px -12px rgba(6, 78, 59, 0.05); }
+        .ambient-glow { box-shadow: 0 0 80px 20px rgba(6, 78, 59, 0.03); }
+        .glass-card { background: rgba(253, 247, 255, 0.7); backdrop-filter: blur(16px); -webkit-backdrop-filter: blur(16px); }
+    </style>
+  <script type="module" crossorigin src="./assets/vitrine-CvqtZ6tb.js"></script>
+</head>
+<body class="bg-surface text-on-surface font-body-md min-h-screen flex flex-col antialiased">
+    <!-- Navbar Header -->
+    <header class="bg-white/80 backdrop-blur-md text-primary docked full-width top-0 sticky shadow-sm z-50 border-b border-emerald-500/5">
+        <div class="max-w-container-max mx-auto px-4 md:px-8 flex justify-between items-center h-20">
+            <div class="flex justify-start">
+                <a class="font-display text-primary tracking-tight font-bold flex items-center gap-3" href="index.html">
+                    <div class="h-16 w-16 rounded-full border border-emerald-500/10 flex items-center justify-center overflow-hidden bg-white shrink-0">
+                        <img src="./assets/logo-nGs2Iwky.png" class="h-full w-full object-contain scale-[1.65]" alt="AXIS EVS Logo" />
+                    </div>
+                    <span class="text-xl md:text-2xl font-bold font-display whitespace-nowrap">AXIS EVS</span>
+                </a>
+            </div>
+            <div class="flex items-center gap-2 md:gap-4">
+                <a class="text-xs md:text-sm font-semibold px-3.5 py-2 rounded-full bg-[#064e3b] text-white border border-transparent transition-all whitespace-nowrap" href="cardapio.html">Cardápio</a>
+                <a class="text-xs md:text-sm font-semibold px-3.5 py-2 rounded-full border border-[#064e3b]/10 text-on-surface-variant hover:text-primary hover:bg-[#064e3b]/5 transition-all whitespace-nowrap" href="programas.html">Programas</a>
+            </div>
+        </div>
+    </header>
+
+    <main class="flex-grow">
+        <!-- Cardápio Section -->
+        <section class="py-xl relative" id="cardapio">
+            <div class="max-w-container-max mx-auto px-gutter">
+                <div class="text-center space-y-md mb-xl">
+                    <h2 class="font-display-lg text-display-lg text-primary font-bold">Menu Sazonal</h2>
+                    <p class="font-body-lg text-body-lg text-on-surface-variant max-w-2xl mx-auto">Pratos desenhados para nutrir corpo e mente, utilizando apenas os ingredientes mais puros da estação.</p>
+                </div>
+                
+                <!-- Category Filters -->
+                <div id="cardapio-filters" class="flex justify-start md:justify-center gap-md mb-lg overflow-x-auto pb-4 px-4 md:px-0">
+                    <button class="filter-btn px-6 py-2 rounded-full bg-[#064e3b] text-white font-label-md text-label-md whitespace-nowrap" data-category="Nutrição">Nutrição</button>
+                    <button class="filter-btn px-6 py-2 rounded-full border border-[#064e3b]/20 text-[#064e3b] font-label-md text-label-md hover:bg-[#064e3b]/5 transition-colors whitespace-nowrap" data-category="Bebidas">Bebidas</button>
+                    <button class="filter-btn px-6 py-2 rounded-full border border-[#064e3b]/20 text-[#064e3b] font-label-md text-label-md hover:bg-[#064e3b]/5 transition-colors whitespace-nowrap" data-category="Sobremesas">Sobremesas</button>
+                </div>
+
+                <!-- COMBOS SECTION -->
+                <div id="combos-section" class="space-y-md mb-lg">
+                    <h3 class="font-headline-sm text-headline-sm text-primary border-b border-gray-200 pb-2 mb-sm font-bold">Combo</h3>
+                    <div id="combos-grid" class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-gutter">
+                        <!-- Combo Cards Populate Here -->
+                    </div>
+                </div>
+
+                <!-- PRODUTOS SECTION -->
+                <div id="produtos-section" class="space-y-md">
+                    <h3 class="font-headline-sm text-headline-sm text-primary border-b border-gray-200 pb-2 mb-sm font-bold">Produtos Individuais</h3>
+                    <div id="produtos-grid" class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-gutter">
+                        <!-- Product Cards Populate Here -->
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="bg-surface-container-lowest text-[#064e3b] font-body-md text-body-md border-t border-outline-variant py-8">
+        <div class="w-full px-lg flex flex-col md:flex-row justify-between items-center max-w-container-max mx-auto gap-lg">
+            <div class="font-headline-sm text-headline-sm font-bold flex-shrink-0">
+                AXIS EVS
+            </div>
+            <div class="text-sm text-gray-500">
+                © 2026 Health & Wellness Ecosystem. All rights reserved.
+            </div>
+        </div>
+    </footer>
+</body>
+</html>
